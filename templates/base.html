@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <title>{% block title %} My Website {% endblock %}</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+
+    <body>
+        <nav class="nav-bar">
+            <div class="left-title">
+                <a class="gradient-text gradient-underline">MY Website </a>
+
+            </div>
+            <div class="right-tags gradient-text">
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+                <a href="#Contact">Contact</a>
+            </div>
+        </nav>
+
+        <section class="container" id="Home">
+            <h1>Welcome to My Website</h1>
+        </section>
+
+        <section class="about" id="About">
+            <p>This is my first webpage!</p>
+            <p>Click the <a href="/about">about</a> to go to the next page.</p>
+        </section>
+
+        <section class="about" style="background-color: #4b729e;">
+            {% block content %}{% endblock %}
+        </section>
+        
+        <footer class="footer" id="Contact">
+            <p>@2026 NILESH</p>
+        </footer>
+    </body>
+
+</html>
